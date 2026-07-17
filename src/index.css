@@ -1,0 +1,13 @@
+html{
+
+scroll-behavior:smooth;
+
+}
+
+body{
+
+background:#111;
+
+overflow-x:hidden;
+
+}
